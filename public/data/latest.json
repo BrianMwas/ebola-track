@@ -1,8 +1,8 @@
 {
-  "snapshot": "2026-12-19T10:47:12.249Z",
-  "inrb_release_tag": "build-2026-12-18-45f15ba2",
-  "inrb_build_time": "2026-12-18T17:34:03+00:00",
-  "inrb_commit": "45f15ba2",
-  "inrb_release_url": "https://github.com/INRB-UMIE/BDBV2026-Data/releases/tag/build-2026-12-18-45f15ba2",
-  "data_as_of": "2026-12-17"
+  "snapshot": "2026-12-21T12:59:10.166Z",
+  "inrb_release_tag": "build-2026-12-21-89850748",
+  "inrb_build_time": "2026-12-21T09:02:30+00:00",
+  "inrb_commit": "89850748",
+  "inrb_release_url": "https://github.com/INRB-UMIE/BDBV2026-Data/releases/tag/build-2026-12-21-89850748",
+  "data_as_of": "2026-12-18"
 }
