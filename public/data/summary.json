@@ -1,15 +1,15 @@
 {
-  "data_as_of": "2026-12-25",
+  "data_as_of": "2026-12-30",
   "countries": [
     {
       "country": "Democratic Republic of the Congo",
       "iso3": "COD",
-      "confirmed_cases": 14001,
-      "confirmed_deaths": 7066,
-      "as_of": "2026-12-25",
-      "source_name": "INSP SitRep MVE, via INRB release build-2026-12-28-dd209e07",
-      "source_url": "https://github.com/INRB-UMIE/BDBV2026-Data/releases/tag/build-2026-12-28-dd209e07",
-      "situation": "Active transmission in 34 health zones in the last 21 days",
+      "confirmed_cases": 14324,
+      "confirmed_deaths": 7270,
+      "as_of": "2026-12-30",
+      "source_name": "INSP SitRep MVE, via INRB release build-2027-01-01-ffddd2e7",
+      "source_url": "https://github.com/INRB-UMIE/BDBV2026-Data/releases/tag/build-2027-01-01-ffddd2e7",
+      "situation": "Active transmission in 37 health zones in the last 21 days",
       "situation_is_override": false,
       "classification": "local_transmission",
       "note": "Community transmission, 8 provinces",
@@ -24,17 +24,17 @@
       "reviewed_by": null,
       "zones": {
         "by_status": {
-          "active": 34,
-          "watch": 10,
-          "cleared": 25,
+          "active": 37,
+          "watch": 9,
+          "cleared": 24,
           "never": 2
         },
         "provinces_with_cases": 8,
         "unassigned_cases": 0,
         "unassigned_deaths": 493,
-        "unassigned_as_of": "2026-12-25",
-        "zone_sum_cases": 14001,
-        "zone_sum_deaths": 6573
+        "unassigned_as_of": "2026-12-30",
+        "zone_sum_cases": 14324,
+        "zone_sum_deaths": 6777
       }
     },
     {
